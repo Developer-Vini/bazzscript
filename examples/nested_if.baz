@@ -1,0 +1,9 @@
+var x = 10;
+
+if (x > 0) {
+    if (x > 5) {
+        print "greater than 5";
+    } else {
+        print "between 1 and 5";
+    }
+}
